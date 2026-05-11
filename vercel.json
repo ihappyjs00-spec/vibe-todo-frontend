@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/todos/:id",
+      "destination": "https://sunny-todo-backend-865e4ce93097.herokuapp.com/todos/:id"
+    },
+    {
+      "source": "/api/todos",
+      "destination": "https://sunny-todo-backend-865e4ce93097.herokuapp.com/todos"
+    }
+  ]
+}

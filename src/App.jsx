@@ -237,9 +237,10 @@ function App() {
       <p className="sub">
         API: <code>{API_BASE_URL}</code>
         <br />
-        다른 주소를 쓰려면 프로젝트 루트 <code>.env</code>에{' '}
-        <code>VITE_API_BASE=…</code> 를 넣으세요. (<code>public</code> 폴더가
-        아니라 <code>package.json</code>과 같은 폴더)
+        Vercel에서는 Heroku 전체 URL을 환경 변수에 넣지 마세요(브라우저 CORS).
+        비우면 <code>/api/todos</code> 프록시를 씁니다. 로컬은 기본{' '}
+        <code>/todos</code> 프록시입니다. 덮어쓰려면 루트 <code>.env</code>에{' '}
+        <code>VITE_API_BASE</code>.
       </p>
 
       {error ? (
